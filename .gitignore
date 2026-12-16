@@ -1,6 +1,22 @@
+# Build artifacts
+*.exe
 *.obj
+*.o
+*.pdb
+*.ilk
+*.bin
 *.tmp
+*.log
+
+# Local tooling / Python chart generator
+scripts/
+*.py
 __pycache__/
 *.pyc
+*.pyo
+
+# Editor & OS files
+.vscode/
+.idea/
 .DS_Store
-kcal.exe
+Thumbs.db

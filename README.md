@@ -65,7 +65,7 @@ You cannot leak memory if **`HeapAlloc`, `VirtualAlloc`, `LocalAlloc`, `GlobalAl
 | **Divides by Zero** | Prints `ERR: div/0` | `panic!()` | `"Cannot divide by zero"` | `Inf` (confidently) | `#DIV/0!` | `ERR:DIVIDE BY 0` |
 | **Works Without Internet** | **Yes** | After `cargo vendor` | Probably | Checks license server | Calls OneDrive | Yes |
 | **Supports `+ - * /`** | **Yes** | Yes | Yes | Yes | Converts to date | Yes |
-| **Supports Graphing** | Ask `scripts/generate_charts.py` | Needs `plotters` | Yes | Yes ($2,350/yr) | Pie charts | Yes |
+| **Supports Graphing** | No (we have standards) | Needs `plotters` | Yes | Yes ($2,350/yr) | Pie charts | Yes |
 
 ---
 
@@ -102,7 +102,7 @@ Zero heap allocators. Zero runtime DLLs. Zero telemetry.
 
 ### Build & Test
 
-Requires **NASM** (`nasm` in `PATH`). Optionally **Python 3** to regenerate the SVG charts and **PowerShell** + `objdump` for the test suite.
+Requires **NASM** (`nasm` in `PATH`). Optionally **PowerShell** + `objdump` for the test suite.
 
 ```powershell
 # Assemble kcal.exe (2,048 bytes)
@@ -110,9 +110,6 @@ Requires **NASM** (`nasm` in `PATH`). Optionally **Python 3** to regenerate the 
 
 # Assemble and run all CLI, piped REPL, and PE import audit tests
 .\build.ps1 -Test
-
-# Regenerate SVG benchmark charts
-python scripts/generate_charts.py
 ```
 
 ### Usage
