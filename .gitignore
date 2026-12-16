@@ -1,0 +1,6 @@
+*.obj
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
+kcal.exe

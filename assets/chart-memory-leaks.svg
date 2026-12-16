@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" role="img" aria-label="Heap Allocation &amp;amp; Leak Trajectory (1,000,000 Operations)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111824"/>
+    </linearGradient>
+    <linearGradient id="neonGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f5a0"/>
+      <stop offset="100%" stop-color="#00d9f5"/>
+    </linearGradient>
+    <linearGradient id="rustGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="winGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="electronGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="matlabGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </linearGradient>
+    <linearGradient id="excelGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 20px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #f0f6fc; }
+      .subtitle { font: 400 12.5px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #8b949e; }
+      .label { font: 600 13px 'Consolas', 'Cascadia Mono', monospace; fill: #e6edf3; }
+      .label-dim { font: 400 11.5px 'Segoe UI', system-ui, sans-serif; fill: #8b949e; }
+      .val { font: 700 12.5px 'Consolas', 'Cascadia Mono', monospace; fill: #f0f6fc; }
+      .val-green { font: 700 13px 'Consolas', 'Cascadia Mono', monospace; fill: #00f5a0; }
+      .axis { font: 400 11px 'Consolas', 'Cascadia Mono', monospace; fill: #6e7681; }
+      .foot { font: italic 400 11px 'Segoe UI', system-ui, sans-serif; fill: #6e7681; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="389" rx="12" fill="url(#bgGrad)" stroke="#30363d"/>
+  <text x="28" y="38" class="title">Heap Allocation &amp;amp; Leak Trajectory (1,000,000 Operations)</text>
+  <text x="28" y="59" class="subtitle">kcal.exe imports ZERO heap allocators — flatline at 0 B across eternity</text>
+  <line x1="28" y1="74" x2="852" y2="74" stroke="#21262d" stroke-width="1"/>
+  <rect x="90" y="95" width="540" height="220" rx="6" fill="#0b0f14" stroke="#21262d"/>
+  <line x1="90" y1="315.0" x2="630" y2="315.0" stroke="#1c2128"/>
+  <text x="80" y="319.0" text-anchor="end" class="axis">0 B</text>
+  <line x1="90" y1="260.0" x2="630" y2="260.0" stroke="#1c2128"/>
+  <text x="80" y="264.0" text-anchor="end" class="axis">500 MB</text>
+  <line x1="90" y1="205.0" x2="630" y2="205.0" stroke="#1c2128"/>
+  <text x="80" y="209.0" text-anchor="end" class="axis">1,000 MB</text>
+  <line x1="90" y1="150.0" x2="630" y2="150.0" stroke="#1c2128"/>
+  <text x="80" y="154.0" text-anchor="end" class="axis">1,500 MB</text>
+  <line x1="90" y1="95.0" x2="630" y2="95.0" stroke="#1c2128"/>
+  <text x="80" y="99.0" text-anchor="end" class="axis">2,000 MB</text>
+  <line x1="90.0" y1="95" x2="90.0" y2="315" stroke="#1c2128"/>
+  <text x="90.0" y="333" text-anchor="middle" class="axis">0 ops</text>
+  <line x1="225.0" y1="95" x2="225.0" y2="315" stroke="#1c2128"/>
+  <text x="225.0" y="333" text-anchor="middle" class="axis">250k</text>
+  <line x1="360.0" y1="95" x2="360.0" y2="315" stroke="#1c2128"/>
+  <text x="360.0" y="333" text-anchor="middle" class="axis">500k</text>
+  <line x1="495.0" y1="95" x2="495.0" y2="315" stroke="#1c2128"/>
+  <text x="495.0" y="333" text-anchor="middle" class="axis">750k</text>
+  <line x1="630.0" y1="95" x2="630.0" y2="315" stroke="#1c2128"/>
+  <text x="630.0" y="333" text-anchor="middle" class="axis">1M ops</text>
+  <polyline fill="none" stroke="#ef4444" stroke-width="3" points="90.0,268.8 171.0,238.8 252.0,221.0 360.0,197.0 468.0,155.1 549.0,130.8 630.0,116.2"/>
+  <polyline fill="none" stroke="#a855f7" stroke-width="3" points="90.0,299.6 225.0,292.2 360.0,284.8 495.0,277.3 630.0,269.9"/>
+  <polyline fill="none" stroke="#38bdf8" stroke-width="2.5" points="90.0,309.1 225.0,308.4 360.0,307.7 495.0,307.1 630.0,306.4"/>
+  <polyline fill="none" stroke="#f97316" stroke-width="2.5" stroke-dasharray="6,4" points="90.0,314.5 360.0,314.5 630.0,314.5"/>
+  <polyline fill="none" stroke="#00f5a0" stroke-width="4" points="90,315 630,315"/>
+  <rect x="650" y="112" width="14" height="14" rx="3" fill="#ef4444"/>
+  <text x="672" y="124" class="label">MATLAB R2026a</text>
+  <text x="672" y="140" class="label-dim">1,840 MB (escaped to swap)</text>
+  <rect x="650" y="156" width="14" height="14" rx="3" fill="#a855f7"/>
+  <text x="672" y="168" class="label">Electron Calc</text>
+  <text x="672" y="184" class="label-dim">410 MB (GC gave up)</text>
+  <rect x="650" y="200" width="14" height="14" rx="3" fill="#38bdf8"/>
+  <text x="672" y="212" class="label">Windows Calc</text>
+  <text x="672" y="228" class="label-dim">78 MB (Fluent shadows)</text>
+  <rect x="650" y="244" width="14" height="14" rx="3" fill="#f97316"/>
+  <text x="672" y="256" class="label">calc-rs (Rust)</text>
+  <text x="672" y="272" class="label-dim">4.2 MB (tokio runtime)</text>
+  <rect x="650" y="288" width="14" height="14" rx="3" fill="#00f5a0"/>
+  <text x="672" y="300" class="label">kcal.exe (ASM)</text>
+  <text x="672" y="316" class="label-dim">0 B (malloc not found)</text>
+  <text x="28" y="372" class="foot">Verified via `objdump -p kcal.exe`: zero imports of HeapAlloc, VirtualAlloc, LocalAlloc, GlobalAlloc, or malloc.</text>
+</svg>

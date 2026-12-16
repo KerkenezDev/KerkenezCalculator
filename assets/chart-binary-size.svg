@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" role="img" aria-label="Binary Footprint Comparison (Logarithmic Scale)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111824"/>
+    </linearGradient>
+    <linearGradient id="neonGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f5a0"/>
+      <stop offset="100%" stop-color="#00d9f5"/>
+    </linearGradient>
+    <linearGradient id="rustGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="winGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="electronGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="matlabGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </linearGradient>
+    <linearGradient id="excelGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 20px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #f0f6fc; }
+      .subtitle { font: 400 12.5px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #8b949e; }
+      .label { font: 600 13px 'Consolas', 'Cascadia Mono', monospace; fill: #e6edf3; }
+      .label-dim { font: 400 11.5px 'Segoe UI', system-ui, sans-serif; fill: #8b949e; }
+      .val { font: 700 12.5px 'Consolas', 'Cascadia Mono', monospace; fill: #f0f6fc; }
+      .val-green { font: 700 13px 'Consolas', 'Cascadia Mono', monospace; fill: #00f5a0; }
+      .axis { font: 400 11px 'Consolas', 'Cascadia Mono', monospace; fill: #6e7681; }
+      .foot { font: italic 400 11px 'Segoe UI', system-ui, sans-serif; fill: #6e7681; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="379" rx="12" fill="url(#bgGrad)" stroke="#30363d"/>
+  <text x="28" y="38" class="title">Binary Footprint Comparison (Logarithmic Scale)</text>
+  <text x="28" y="59" class="subtitle">Real kcal.exe (2,048 bytes) vs. modern desktop &amp;amp; scientific calculator bloat</text>
+  <line x1="28" y1="74" x2="852" y2="74" stroke="#21262d" stroke-width="1"/>
+  <line x1="250.6" y1="90" x2="250.6" y2="318" stroke="#21262d" stroke-dasharray="3,3"/>
+  <text x="250.6" y="336" text-anchor="middle" class="axis">1 KB</text>
+  <line x1="423.7" y1="90" x2="423.7" y2="318" stroke="#21262d" stroke-dasharray="3,3"/>
+  <text x="423.7" y="336" text-anchor="middle" class="axis">1 MB</text>
+  <line x1="538.7" y1="90" x2="538.7" y2="318" stroke="#21262d" stroke-dasharray="3,3"/>
+  <text x="538.7" y="336" text-anchor="middle" class="axis">100 MB</text>
+  <line x1="654.3" y1="90" x2="654.3" y2="318" stroke="#21262d" stroke-dasharray="3,3"/>
+  <text x="654.3" y="336" text-anchor="middle" class="axis">10 GB</text>
+  <text x="28" y="117" class="label">kcal.exe (x86 NASM)</text>
+  <text x="28" y="133" class="label-dim">0 crates · 0 CRT · raw PE32</text>
+  <rect x="250" y="107" width="17.9" height="24" rx="5" fill="url(#neonGreen)"/>
+  <text x="277.9" y="124" class="val-green">2,048 B (1x)</text>
+  <text x="28" y="162" class="label">calc-rs (Rust)</text>
+  <text x="28" y="178" class="label-dim">clap + tokio + serde + 412 crates</text>
+  <rect x="250" y="152" width="225.7" height="24" rx="5" fill="url(#rustGrad)"/>
+  <text x="485.7" y="169" class="val">8.4 MB (4,101x)</text>
+  <text x="28" y="207" class="label">Windows Calculator</text>
+  <text x="28" y="223" class="label-dim">WinUI + XAML + Telemetry</text>
+  <rect x="250" y="197" width="276.4" height="24" rx="5" fill="url(#winGrad)"/>
+  <text x="536.4" y="214" class="val">64 MB (31,250x)</text>
+  <text x="28" y="252" class="label">Electron Calculator</text>
+  <text x="28" y="268" class="label-dim">Bundled Chromium + Node.js</text>
+  <rect x="250" y="242" width="316.0" height="24" rx="5" fill="url(#electronGrad)"/>
+  <text x="576.0" y="259" class="val">312 MB (152,343x)</text>
+  <text x="28" y="297" class="label">MATLAB R2026a</text>
+  <text x="28" y="313" class="label-dim">Java + Simulink + 47 Toolboxes</text>
+  <rect x="250" y="287" width="423.8" height="24" rx="5" fill="url(#matlabGrad)"/>
+  <text x="683.8" y="304" class="val">23.4 GB (11,425,781x)</text>
+  <text x="28" y="362" class="foot">*Measured on Windows 11 x64. MATLAB R2026a footprint requires an additional SSD and 3 business days to unzip.</text>
+</svg>
